@@ -1,0 +1,1 @@
+A mobile POS and inventory app that helps small retail shops eliminate manual tracking errors by automatically deducting stock on every sale and alerting owners before fast-moving or perishable items run out.
