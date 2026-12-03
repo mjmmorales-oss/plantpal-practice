@@ -1,2 +1,3 @@
 A mobile POS and inventory app that helps small retail shops eliminate manual tracking errors by automatically deducting stock on every sale and alerting owners before fast-moving or perishable items run out.
 A web app that uses a cloud-hosted AI service to help users describe their symptoms and receive general guidance on whether to rest, see a doctor, or seek urgent care. It uses pervasive access, so it works on any browser, anywhere, at any time. Results are saved to a cloud health diary that users can show to their doctor.
+A shared expense and receipt-splitting web app for roommates and project teams that scans itemized bills, automatically calculates each member's share, and tracks pending repayments in a live cloud dashboard.
